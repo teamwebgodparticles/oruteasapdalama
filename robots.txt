@@ -1,0 +1,44 @@
+User-agent: *
+
+# Allow all public pages
+Allow: /
+Allow: /about
+Allow: /events
+Allow: /ots-2026-calendar
+Allow: /shop
+Allow: /news-and-articles
+Allow: /gallery
+Allow: /membership-registration
+Allow: /terms-and-conditions
+Allow: /shipping-and-delivery-policy
+Allow: /cancellation-and-refund-policy
+Allow: /privacy-policy
+Allow: /cookies-policy
+Allow: /pricing-policy
+
+# Block private/user-only pages
+Disallow: /login
+Disallow: /logout
+Disallow: /register
+Disallow: /account
+Disallow: /cart
+Disallow: /checkout
+Disallow: /order
+Disallow: /orders
+Disallow: /payment
+Disallow: /thank-you
+Disallow: /dashboard
+
+# Block admin and backend paths
+Disallow: /admin
+Disallow: /api/
+Disallow: /api
+
+# Block static asset directories (no SEO value)
+Disallow: /assets/
+
+# Block query strings and search results
+Disallow: /*?*
+
+# Sitemap location
+Sitemap: https://www.oruteasapdalama.com/sitemap.xml

@@ -1,0 +1,394 @@
+header.sticky .disable-fixed .navbar-brand,
+header.sticky .fixed-header .navbar-brand {
+    padding: 20px 0 !important;
+}
+
+.bg-red {
+    background-color: var(--very-light-gray) !important;
+}
+
+.countdown-style-01 .counter-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex
+}
+
+.countdown-style-01 .counter-container .countdown-box {
+    width: 60px;
+    min-height: 60px;
+    padding: 5px;
+    margin: 0 5px;
+}
+
+.countdown-style-01 .counter-container .countdown-box .number {
+    font-size: 22px;
+    line-height: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    letter-spacing: 0px;
+}
+
+.countdown-style-01 .counter-container .countdown-box span {
+    font-size: 10px;
+    line-height: 0px;
+    color: black;
+    text-transform: lowercase;
+}
+
+footer .footer-logo img {
+    max-height: 80px !important;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 40px 0;
+    background-color: transparent;
+}
+
+.line {
+    flex-grow: 1;
+    height: 2px;
+    background-color: #A52A2A;
+    margin: 0 15px;
+}
+
+.news-badge {
+    background-color: #A52A2A;
+    color: #FFFFFF;
+    padding: 10px 25px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+}
+
+.counter-container {
+    justify-content: center !important;
+}
+
+.hidden-radio {
+    display: none;
+}
+
+.radio-button-label {
+    display: inline-block;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    width: 100%;
+}
+
+.radio-button-label:first-of-type {
+    margin-right: 10px;
+}
+
+
+.radio-button-label:hover {
+    background-color: #e0e0e0;
+    border-color: #999;
+}
+
+.hidden-radio:checked+.radio-button-label {
+    background-color: green;
+    color: #fff;
+    border-color: green;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.radio-button-group {
+    display: flex;
+}
+
+
+
+.btn-link-style {
+    background-color: transparent !important;
+    border: none !important;
+    color: var(--bs-link-color, #0d6efd) !important;
+    padding: 0 !important;
+    text-decoration: underline;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+.btn-link-style:hover {
+    color: var(--bs-link-hover-color, #0a58ca) !important;
+    text-decoration: underline;
+}
+
+.btn-link-style:focus {
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+.person-form-section {
+    border-left: 5px solid #d32f2f !important;
+    padding: 10px !important;
+    background-color: #fffaf0 !important;
+    margin-bottom: 2rem !important;
+    border-radius: 10px !important;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* .footer-dark a:hover,
+.footer-light a:hover,
+.footer-navbar li a:hover {
+    color: black !important;
+} */
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: var(--base-color) !important;
+}
+
+.breadcrumb-item.active {
+    color: var(--base-color) !important;
+}
+
+.scan-code {
+    background-color: #e6e3e3;
+    margin: 0px 20px 0px;
+    border-radius: 99px;
+    border: 1px dotted gray;
+}
+
+.ticket-content-dimmed {
+    opacity: 0.6;
+    filter: grayscale(80%);
+    pointer-events: none;
+}
+
+.event-finished-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.event-finished-tag {
+    position: relative;
+    z-index: 11;
+    background-color: #d9534f;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transform: rotate(-5deg);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+table {
+    --bs-table-border-color: var(--very-light-gray) !important;
+}
+
+@media (max-width: 992px) {
+
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .table-scroll {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .table {
+        min-width: 100px;
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .table-scroll::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    .table-scroll::-webkit-scrollbar-track {
+        background: #f1f1f1;
+    }
+
+    .table-scroll::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 4px;
+    }
+
+    .table-scroll::-webkit-scrollbar-thumb:hover {
+        background: #555;
+    }
+}
+
+.tab-style-08 ul .nav-item .nav-link {
+    padding: 10px !important;
+}
+
+.tab-style-08 ul .nav-item .nav-link.active,
+.tab-style-08 ul .nav-item .nav-link.show,
+.tab-style-08 ul .nav-item .nav-link:hover {
+    color: var(--base-color) !important;
+    background-color: var(--very-light-gray) !important;
+}
+
+form {
+    margin-bottom: 0px !important;
+}
+
+.list-style-04 li {
+    margin: 0px !important;
+    list-style: disc;
+}
+
+.countdown-style-01 {
+    text-align: left !important;
+    justify-content: left !important;
+    display: flex;
+}
+
+.btn-instagram {
+    background: #E4405F;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.btn-instagram:hover {
+    background: #d32a4e;
+    color: #fff;
+}
+
+@media only screen and (max-width: 600px) {
+    .left {
+        width: 100% !important;
+        border-right: none !important;
+    }
+
+    .center {
+        width: 100% !important;
+        border-right: none !important;
+    }
+
+    .right {
+        width: 100% !important;
+        padding: 0px !important;
+        justify-content: center !important;
+        background: transparent !important;
+    }
+
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* =========================================
+   OFF-CANVAS CART STYLES (Desktop & Mobile)
+   ========================================= */
+
+/* 1. Width & Positioning */
+.offcanvas.offcanvas-end {
+    width: 450px;
+    /* Default is 400px. 450px looks better on Desktop */
+    border-left: none;
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.15);
+    /* Soft shadow for depth */
+    z-index: 9999;
+    /* Ensure it sits ON TOP of your sticky header */
+}
+
+/* Mobile override: Full width on very small phones */
+@media (max-width: 575px) {
+    .offcanvas.offcanvas-end {
+        width: 85%;
+    }
+
+    .login-button {
+        display: none !important;
+    }
+
+    .for-phone {
+        display: none !important;
+    }
+
+    .top-space-margin-for-phone {
+        margin-top: 76px !important;
+    }
+}
+
+/* 2. Header Styling */
+.offcanvas-header {
+    padding: 1.5rem;
+    background-color: #fff;
+    /* Ensure it's white */
+}
+
+.offcanvas-title {
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* 3. Body & Scrollbar Styling */
+.offcanvas-body {
+    padding: 1.5rem;
+}
+
+/* Custom Thin Scrollbar (Webkit browsers: Chrome, Safari, Edge) */
+.offcanvas-body ul::-webkit-scrollbar {
+    width: 6px;
+}
+
+.offcanvas-body ul::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.offcanvas-body ul::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+.offcanvas-body ul::-webkit-scrollbar-thumb:hover {
+    background: #aaa;
+}
+
+/* 4. Overlay/Backdrop (The dark background behind the canvas) */
+.offcanvas-backdrop.show {
+    opacity: 0.6;
+    /* Make it slightly darker than default for focus */
+    background-color: #000;
+}
+
+@media screen and (max-width: 1400px) {
+    .navbar .navbar-nav .nav-link {
+        font-size: 16px !important;
+    }
+}
